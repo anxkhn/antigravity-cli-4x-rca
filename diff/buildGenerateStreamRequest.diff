@@ -1,0 +1,11 @@
+--- 1.5.16	2026-11-30 00:53:48
++++ 1.5.17	2026-11-30 00:53:48
+@@ -195,7 +195,7 @@
+ mov	r8d, eax
+ test	r8b, r8b
+ je	ADDR 
+-lea	rsi, [rip+X]     ; "custom_agentdisplay_nameccpa_missingre_s"
++lea	rsi, [rip+X]     ; "custom_agentvisualstudiodisplay_nameccpa"
+ mov	edx, 0xc
+ mov	qword ptr [rsp + 0x50], rdx
+ mov	qword ptr [rsp + 0x80], rsi
